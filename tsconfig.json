@@ -1,12 +1,18 @@
 {
   "compilerOptions": {
-    /* Visit https://aka.ms/tsconfig to read more about this file */
-     "resolveJsonModule": true,
-     "moduleResolution": "node",
+    "target": "es2019",
+    "module": "esnext",
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
     "baseUrl": "./",
     "paths": {
       "*": ["node_modules/*", "src/*"]
     },
+    "strict": true,
+    "skipLibCheck": true
+  },
 
     /* Projects */
     // "incremental": true,                              /* Save .tsbuildinfo files to allow for incremental compilation of projects. */
@@ -117,4 +123,4 @@
     "skipLibCheck": true                                 /* Skip type checking all .d.ts files. */
   }
   
-}
+
